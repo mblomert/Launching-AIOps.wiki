@@ -1,4 +1,0 @@
-The scope of your AIOps project is dependent on the goals your IT Operations team wants to accomplish. Your AIOps solution is less likely to fail if you properly quantify how your business will benefit from a machine learning tool analyzing your IT Operations data. The following considerations should be made:
- 
-* **Specific use cases that can be solved with AIOps:** Pinpoint the weaknesses of your current IT Operations infrastructure including manual tasks, workflows, and data acquisition. For example, this can include inefficiencies in your incident management system or unreliable network bandwidth in your organization. Consider how an AIOps solution would improve them.
-* **Determination of KPIs:** Identify the specific criteria that determines the success of your AIOps initiative. Specific KPIs provide metrics for tracking the improvement of your IT Operations processes via automation.
