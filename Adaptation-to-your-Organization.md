@@ -1,4 +1,0 @@
-An AIOps implementation is only as successful as an organization’s ability to adapt to the changes it introduces. Machine learning can leave a tremendous impact on your IT Operations infrastructure, but it must also be understood by the users who interact with it. Consider these obstacles when determining how your organization adapts to new AI tools:
- 
-* **Explainable data:** Your IT Operations team should be able to easily understand and explain the correlations between different data types that your machine learning tools are discovering. A comprehensive user experience and supplemental training can assist in this goal.
-* **Flexible Workflows:** The tools chosen as part of an AIOps project should be moldable to the current processes and policies of your business. Consider how well these tools can be utilized within existing organizational workflows or if a change management initiative is necessary to implement appropriate new workflows.
